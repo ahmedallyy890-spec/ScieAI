@@ -17,6 +17,11 @@ with page_sidebar:
 
 #main page
 
+st.set_page_config(
+    page_title="Science AI",
+    page_icon="🔬"
+)
+
 st.title("ScienceAI 🔬")
 st.write("That you can search in scientific way without distractions.")
 
